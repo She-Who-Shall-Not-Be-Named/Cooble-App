@@ -1,0 +1,102 @@
+@page "/login"
+@layout EmptyLayout
+
+
+<div class="login-wrapper">
+    <div class="right"> <!-- Right side of page -->
+        <div class="login-nav">
+            <nav>
+                <a href="">About Us</a>
+            </nav>
+        </div>
+
+        <div class="jobs-animation-box">
+
+            <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div class="browser-title">Job Search</div>
+            </div>
+
+            <div class="jobs-header">
+                <div class="search-box">Search jobs...</div>
+                <div class="filter-pill mb-3">Remote</div>
+            </div>
+
+            <div class="jobs-viewport">
+                <div class="jobs-track">
+
+                    <div class="job-card">
+                        <h4>Software Engineer</h4>
+                        <p>New York, NY • $120k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Frontend Developer</h4>
+                        <p>Remote • $110k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Data Analyst</h4>
+                        <p>Hybrid • $95k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Product Designer</h4>
+                        <p>Brooklyn, NY • $105k</p>
+                    </div>
+
+                    <!-- duplicate the same cards again for seamless looping -->
+                    <div class="job-card">
+                        <h4>Software Engineer</h4>
+                        <p>New York, NY • $120k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Frontend Developer</h4>
+                        <p>Remote • $110k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Data Analyst</h4>
+                        <p>Hybrid • $95k</p>
+                    </div>
+                    <div class="job-card">
+                        <h4>Product Designer</h4>
+                        <p>Brooklyn, NY • $105k</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+
+    <div class="left"> <!-- Left Side of page -->
+        <img src="images/Cooble-logo.png" alt="Cooble logo" class="logo" />
+
+        <div class="slogan-group">
+            <h2 class="slogan">Tired of Ghost Jobs?</h2>
+            <h2 class="slogan mb-3">Get a Job Rating Today!</h2>
+            <p>Welcome back! Please log into your account.</p>
+        </div>
+
+        <div class="login-form">
+            <form>
+                <div class="row">
+                    <div class="col-12 form-floating ">
+                        <input type="email" class="form-control"  id="loginEmail" name="loginEmail" placeholder=" " />
+                        <label for="loginEmail">Email Address</label>   
+                    </div>
+                    <div class="col-12 form-floating ">
+                        <input type="password" class="form-control" id="loginPassword" name="loginPassword" placeholder=" " /> 
+                        <label for="loginPassword">Password</label>               
+                    </div>
+                </div>
+                <div class="form-check mt-3 remember-row">
+                    <input class="form-check-input" type="checkbox" id="remember-me" name="remember-me" />
+                    <label class="form-check-label" for="remember-me">Remember Me</label>
+                    <a class="nav-link active forgot-pswd" href="#">Forgot Password?</a>
+                </div>
+                <div class="login-buttons">
+                    <button type="submit" class="btn btn-primary" id="login-button" name="login-button" >Log in</button>
+                    <button type="button" class="btn btn-secondary" id="signup-button" name="signup-button" >Sign Up</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
